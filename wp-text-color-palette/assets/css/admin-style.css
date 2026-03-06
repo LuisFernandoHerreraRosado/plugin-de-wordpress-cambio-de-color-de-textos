@@ -1,0 +1,69 @@
+.wptcp-settings-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.wptcp-settings-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.wptcp-preview-container {
+    flex: 1;
+    min-width: 300px;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#wptcp-preview-box {
+    border: 1px dashed #bbb;
+    padding: 15px;
+    background: #f9f9f9;
+}
+
+.preview-menu {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+}
+
+.preview-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.preview-menu a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.preview-title {
+    margin-top: 0;
+}
+
+.preview-button {
+    border: none;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.wptcp-restore-form {
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+/* Color picker styling fixes */
+.wp-picker-container {
+    margin-bottom: 5px;
+}
